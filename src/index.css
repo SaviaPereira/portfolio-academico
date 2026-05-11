@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-surface: #0c0c0e;
+  --color-surface-elevated: #141418;
+  --color-card: #18181c;
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+  --color-teal: #2dd4bf;
+  --color-teal-dim: #0d9488;
+  --color-orange: #fb923c;
+  --color-muted: #9ca3af;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply m-0 min-h-svh bg-[#0a0a0c] font-sans text-zinc-200 antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(45, 212, 191, 0.12), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 0%, rgba(251, 146, 60, 0.06), transparent);
+  }
+}
