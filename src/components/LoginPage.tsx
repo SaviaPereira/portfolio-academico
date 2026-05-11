@@ -133,7 +133,7 @@ export function LoginPage({ onLogin }: Props) {
       </div>
 
       <p className="mt-8 max-w-sm text-center text-xs leading-relaxed text-zinc-600">
-        Autenticação apenas para demonstração: credenciais definidas no código (front-end), sem servidor.
+        Autenticação apenas para demonstração.
       </p>
     </div>
   )
